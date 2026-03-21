@@ -1,0 +1,15 @@
+{
+  "tsserver.enable": true,
+  "javascript.validate.enable": true,
+  "typescript.suggest.enabled": true,
+  "typescript.updateImportsOnFileMove.enabled": true,
+  "coc.preferences.rootPatterns": [
+    ".git",
+    ".hg",
+    "package.json",
+    "tsconfig.json",
+    "jsconfig.json",
+    "pnpm-workspace.yaml",
+    "go.mod"
+  ]
+}
