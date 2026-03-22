@@ -11,5 +11,26 @@
     "jsconfig.json",
     "pnpm-workspace.yaml",
     "go.mod"
-  ]
+  ],
+  "prettier.enable": true,
+  "prettier.onlyUseLocalVersion": true,
+  "prettier.requireConfig": false,
+  "prettier.useEditorConfig": true,
+  "prettier.tabWidth": 2,
+  "prettier.useTabs": false,
+  "eslint.enable": true,
+  "eslint.run": "onType",
+  "eslint.autoFixOnSave": true,
+  "eslint.fixOnSaveTimeout": 2000,
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "eslint.experimental.useFlatConfig": false,
+  "[javascript][javascriptreact][typescript][typescriptreact][json][jsonc][css][scss][less][html][graphql][markdown]": {
+    "coc.preferences.formatOnSave": true,
+    "coc.preferences.formatOnSaveTimeout": 2000
+  }
 }

@@ -463,6 +463,6 @@ let g:coc_global_extensions = [
       \ 'coc-css',
       \ ]
 
-" Format with prettier on save
+" Prettier: format on save is set in coc-settings.json; this forces format without saving
 command! -nargs=0 Prettier :CocCommand prettier.forceFormatDocument
 nmap <leader>f :Prettier<CR>
